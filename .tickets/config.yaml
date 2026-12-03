@@ -1,0 +1,40 @@
+schema_version: 1
+project: {name: "Ticket.md", prefix: TKT}
+defaults: {type: task, priority: medium}
+
+priorities:
+  - {id: low, name: Low, rank: 10}
+  - {id: medium, name: Medium, rank: 20}
+  - {id: high, name: High, rank: 30}
+  - {id: urgent, name: Urgent, rank: 40}
+
+types:
+  - {id: task, name: Task, workflow: default}
+  - {id: feature, name: Feature, workflow: development}
+  - {id: bug, name: Bug, workflow: development}
+
+statuses:
+  - {id: backlog, name: Backlog, category: pending}
+  - {id: todo, name: Todo, category: pending}
+  - {id: in_progress, name: In Progress, category: active}
+  - {id: review, name: Review, category: active}
+  - {id: done, name: Done, category: completed}
+  - {id: cancelled, name: Cancelled, category: cancelled}
+
+workflows:
+  default:
+    initial: todo
+    transitions:
+      todo: [in_progress, cancelled]
+      in_progress: [todo, done, cancelled]
+      done: [todo]
+      cancelled: [todo]
+  development:
+    initial: backlog
+    transitions:
+      backlog: [todo, cancelled]
+      todo: [backlog, in_progress, cancelled]
+      in_progress: [todo, review, cancelled]
+      review: [in_progress, done, cancelled]
+      done: [todo]
+      cancelled: [backlog]
