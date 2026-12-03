@@ -10,7 +10,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"ticket-cli/internal/project"
+	"github.com/njverse/Ticket.md/internal/project"
 )
 
 func (a *app) editCommand(configuration bool) *cobra.Command {

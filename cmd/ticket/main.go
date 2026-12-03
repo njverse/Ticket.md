@@ -6,7 +6,7 @@ import (
 	"os/signal"
 	"runtime/debug"
 
-	"ticket-cli/internal/cli"
+	"github.com/njverse/Ticket.md/internal/cli"
 )
 
 var version string

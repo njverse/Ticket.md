@@ -15,7 +15,7 @@ import (
 	"testing"
 	"time"
 
-	"ticket-cli/internal/store"
+	"github.com/njverse/Ticket.md/internal/store"
 )
 
 type invocation struct {

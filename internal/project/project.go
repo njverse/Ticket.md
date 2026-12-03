@@ -10,8 +10,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"ticket-cli/internal/config"
-	"ticket-cli/internal/store"
+	"github.com/njverse/Ticket.md/internal/config"
+	"github.com/njverse/Ticket.md/internal/store"
 )
 
 type Error struct {

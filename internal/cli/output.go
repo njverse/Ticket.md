@@ -12,7 +12,7 @@ import (
 	"github.com/spf13/cobra"
 	"go.yaml.in/yaml/v3"
 
-	"ticket-cli/internal/project"
+	"github.com/njverse/Ticket.md/internal/project"
 )
 
 type versionResult struct {

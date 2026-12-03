@@ -9,9 +9,9 @@ import (
 	"slices"
 	"strings"
 
-	"ticket-cli/internal/config"
-	"ticket-cli/internal/store"
-	"ticket-cli/internal/ticket"
+	"github.com/njverse/Ticket.md/internal/config"
+	"github.com/njverse/Ticket.md/internal/store"
+	"github.com/njverse/Ticket.md/internal/ticket"
 )
 
 type Diagnostic struct {

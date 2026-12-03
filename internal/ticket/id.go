@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	"ticket-cli/internal/config"
+	"github.com/njverse/Ticket.md/internal/config"
 )
 
 type ID struct {

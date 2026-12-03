@@ -13,10 +13,10 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"ticket-cli/internal/config"
-	"ticket-cli/internal/project"
-	"ticket-cli/internal/store"
-	"ticket-cli/internal/ticket"
+	"github.com/njverse/Ticket.md/internal/config"
+	"github.com/njverse/Ticket.md/internal/project"
+	"github.com/njverse/Ticket.md/internal/store"
+	"github.com/njverse/Ticket.md/internal/ticket"
 )
 
 type app struct {

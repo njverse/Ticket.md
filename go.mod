@@ -1,4 +1,4 @@
-module ticket-cli
+module github.com/njverse/Ticket.md
 
 go 1.25.0
 
